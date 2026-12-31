@@ -227574,7 +227574,7 @@
          "Tier" : 3
       },
       {
-         "FriendlyName" : "Nurse Joy",
+         "FriendlyName" : "Dziwka 3",
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : false,
@@ -227668,7 +227668,7 @@
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : false,
-         "Rarity" : "UNCOMMON",
+         "Rarity" : "MYTHIC",
          "RequiredShards" : 0,
          "SkinID" : "SKIN29",
          "Tier" : 2
@@ -228415,18 +228415,18 @@
          "Version" : "0.30"
       },
       {
-         "FriendlyName" : "ENFERMEIRA",
+         "FriendlyName" : "Dziwka 1",
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : false,
-         "Rarity" : "UNCOMMON",
+         "Rarity" : "MYTHIC",
          "RequiredShards" : 0,
          "SkinID" : "SKIN104",
          "Tier" : 6,
          "Version" : "0.30"
       },
       {
-         "FriendlyName" : "Nurse Carita",
+         "FriendlyName" : "Dziwka 2",
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : false,
@@ -228617,7 +228617,7 @@
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : false,
-         "Rarity" : "UNCOMMON",
+         "Rarity" : "MYTHIC",
          "RequiredShards" : 0,
          "SkinID" : "SKIN122",
          "Tier" : 2,
@@ -228628,7 +228628,7 @@
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : false,
-         "Rarity" : "UNCOMMON",
+         "Rarity" : "MYTHIC",
          "RequiredShards" : 0,
          "SkinID" : "SKIN123",
          "Tier" : 2,
@@ -228778,11 +228778,11 @@
          "Version" : "0.30"
       },
       {
-         "FriendlyName" : "Pedro Atacante",
+         "FriendlyName" : "Maciej Footbolista",
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : false,
-         "Rarity" : "COMMON",
+         "Rarity" : "MYTHIC",
          "RequiredShards" : 0,
          "SkinID" : "SKIN137",
          "Tier" : 1,
@@ -230967,7 +230967,7 @@
          "Version" : "0.46"
       },
       {
-         "FriendlyName" : "Veloci T",
+         "FriendlyName" : "Cfel",
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : true,
@@ -231110,11 +231110,11 @@
          "Version" : "0.47"
       },
       {
-         "FriendlyName" : "Bolt",
+         "FriendlyName" : "Q5av's fav skin",
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : true,
-         "Rarity" : "SPECIAL",
+         "Rarity" : "mythic",
          "RequiredShards" : 0,
          "SkinID" : "SKIN421",
          "Tier" : 6,
@@ -231781,7 +231781,7 @@
          "Version" : "0.51"
       },
       {
-         "FriendlyName" : "Cancer",
+         "FriendlyName" : "idk",
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : true,
@@ -232595,7 +232595,7 @@
          "Version" : "0.55"
       },
       {
-         "FriendlyName" : "Mad Mister",
+         "FriendlyName" : "Wkurwiony Maciej",
          "Hidden" : false,
          "IsFallback" : false,
          "NoGacha" : true,
